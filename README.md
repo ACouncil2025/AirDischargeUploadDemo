@@ -28,6 +28,11 @@ Air discharge remains a key concern of Auckland’s environment, with industrial
    $ requests
    ```
 
+2. Then install
+
+   ```
+   $ pip install -r requirements.txt
+   ```
 2. Run the app
 
    ```
