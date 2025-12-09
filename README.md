@@ -36,5 +36,5 @@ Air discharge remains a key concern of Auckland’s environment, with industrial
 2. Run the app
 
    ```
-   $ streamlit run streamlit_app.py
+   $ streamlit run air_discharge_dashboard_demo.py
    ```
