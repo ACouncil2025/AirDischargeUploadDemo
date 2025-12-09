@@ -14,18 +14,18 @@ Air discharge remains a key concern of Auckland’s environment, with industrial
 
 ### Requirements for the Prototype
 
-1. Install the requirements
+1. Create a requirements.txt file with this content
 
    ```
-   $ pip install streamlit
-   $ pip install pandas
-   $ pip install numpy
-   $ pip install sqlite3-binary
-   $ pip install matplotlib
-   $ pip install seaborn
-   $ pip install pydeck
-   $ pip install geopy
-   $ pip install requests
+   $ streamlit
+   $ pandas
+   $ numpy
+   $ sqlite3-binary
+   $ matplotlib
+   $ seaborn
+   $ pydeck
+   $ geopy
+   $ requests
    ```
 
 2. Run the app
