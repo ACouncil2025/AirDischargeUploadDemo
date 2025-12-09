@@ -1,7 +1,5 @@
 # Air Discharge Consents for Auckland Council
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
 ### Project Overview
 
 ### Team Members and Roles
