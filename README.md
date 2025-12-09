@@ -1,10 +1,12 @@
-# 🎈 Blank app template
-
-A simple Streamlit app template for you to modify!
+# Air Discharge Consents for Auckland Council
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
 
-### How to run it on your own machine
+### Project Overview
+
+### Team Members and Roles
+
+### Requirements for the Prototype
 
 1. Install the requirements
 
